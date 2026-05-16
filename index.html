@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Patient Dashboard — Jessica Taylor</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">Coalition<span>Health</span></div>
+      <nav>0                                                                                                                   
+        <ul>
+          <li class="active">Dashboard</li>
+          <li>Patients</li>
+          <li>Analytics</li>
+          <li>Settings</li>
+        </ul>
+      </nav>
+      <div class="sidebar-foot">v1.0</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="search">
+          <input type="text" placeholder="Search..." disabled />
+        </div>
+        <div class="top-actions">
+          <div class="user">Reviewer</div>
+        </div>
+      </header>
+
+      <section class="content">
+        <section class="patient-overview">
+          <div class="patient-card">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='96'><rect rx='48' width='96' height='96' fill='%23e2e8f0'/></svg>" alt="avatar" class="avatar"/>
+            <div class="patient-info">
+              <h1 id="patient-name">Jessica Taylor</h1>
+              <p id="patient-meta">Age — • — ID: —</p>
+              <div class="tags">
+                <span id="gender">F</span>
+                <span id="blood-type">O+</span>
+                <span id="last-visit">Last: —</span>
+              </div>
+            </div>
+            <div class="patient-actions">
+              <button id="editBtn" disabled>⋯</button>
+            </div>
+          </div>
+
+          <div class="vitals-grid">
+            <div class="vital">
+              <div class="label">Heart Rate</div>
+              <div class="value" id="hr">— bpm</div>
+            </div>
+            <div class="vital">
+              <div class="label">Weight</div>
+              <div class="value" id="weight">— kg</div>
+            </div>
+            <div class="vital">
+              <div class="label">Height</div>
+              <div class="value" id="height">— cm</div>
+            </div>
+            <div class="vital">
+              <div class="label">Allergies</div>
+              <div class="value" id="allergies">—</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="chart-section">
+          <div class="chart-card">
+            <div class="chart-header">
+              <h2>Blood Pressure (Yearly)</h2>
+              <p class="chart-sub">Systolic / Diastolic trends</p>
+            </div>
+            <canvas id="bpChart" height="120"></canvas>
+          </div>
+        </section>
+
+        <section class="notes-section">
+          <div class="notes-card">
+            <h3>Notes</h3>
+            <p id="notes">—</p>
+          </div>
+        </section>
+
+      </section> <!-- content -->
+    </main>
+  </div>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>
